@@ -6,3 +6,4 @@ after transfer back to user
 actions disabled
 actions re-enabled
 archived
+unarchived
